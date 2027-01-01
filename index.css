@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ff-bg: #faf5ee;
+  --ff-surface: #fffdf9;
+  --ff-surface-alt: #f3ece3;
+  --ff-surface-elevated: #ede3d7;
+  --ff-surface-warm: #f6ebe3;
+  --ff-border: #e4d8ca;
+  --ff-border-warm: #d9bba8;
+  --ff-text: #221914;
+  --ff-text-secondary: #5c4b40;
+  --ff-text-muted: #7a685b;
+  --ff-accent: #ff8e64;
+  --ff-accent-hover: #ff7c4c;
+  --ff-accent-text: #1c130e;
+  --ff-accent-soft: #f5e2d5;
+  --ff-accent-brown: #4f2a19;
+  --ff-open-bg: #174b2b;
+  --ff-open-text: #e9f9ee;
+  --ff-closed-bg: #5c2424;
+  --ff-closed-text: #f9e6e6;
+  --ff-success: #70be8a;
+  --ff-success-card-bg: #eaf5ed;
+  --ff-success-card-border: #badbc3;
+  --ff-star: #f2b830;
+  --ff-cream: #f1ead7;
+  --ff-tab-active-bg: #221914;
+  --ff-tab-active-text: #fffdf9;
+}
+
+.dark {
+  --ff-bg: #15120d;
+  --ff-surface: #211a14;
+  --ff-surface-alt: #28201a;
+  --ff-surface-elevated: #2f2420;
+  --ff-surface-warm: #362218;
+  --ff-border: #322821;
+  --ff-border-warm: #583625;
+  --ff-text: #f5efe6;
+  --ff-text-secondary: #c9beb1;
+  --ff-text-muted: #9f9284;
+  --ff-accent: #ff8e64;
+  --ff-accent-hover: #ff9c77;
+  --ff-accent-text: #1b130d;
+  --ff-accent-soft: #3a2319;
+  --ff-accent-brown: #4c2a1b;
+  --ff-open-bg: #1b4a2c;
+  --ff-open-text: #e6f6ea;
+  --ff-closed-bg: #4c2020;
+  --ff-closed-text: #f4d8d8;
+  --ff-success: #6fc288;
+  --ff-success-card-bg: #102b18;
+  --ff-success-card-border: #1e4b2c;
+  --ff-star: #f2b830;
+  --ff-cream: #f1ead7;
+  --ff-tab-active-bg: #f5efe6;
+  --ff-tab-active-text: #1b140f;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--ff-bg);
+    color: var(--ff-text);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
